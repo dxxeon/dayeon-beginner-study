@@ -6,11 +6,11 @@
 //
 
 protocol FetchCharacterUseCase {
-    func execute() -> [Character]
+    func execute() -> [CharacterEntity]
 }
 
 final class DefaultFetchCharacterUseCase: FetchCharacterUseCase {
     private let repository: CharacterRepository
     init(repository: CharacterRepository) { self.repository = repository }
-    func execute() -> [Character] { repository.fetchCharacters() }
+    func execute() -> [CharacterEntity] { repository.fetchCharacters() }
 }

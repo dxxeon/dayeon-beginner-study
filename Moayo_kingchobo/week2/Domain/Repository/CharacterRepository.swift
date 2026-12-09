@@ -6,5 +6,5 @@
 //
 
 protocol CharacterRepository {
-    func fetchCharacters() -> [Character]
+    func fetchCharacters() -> [CharacterEntity]
 }

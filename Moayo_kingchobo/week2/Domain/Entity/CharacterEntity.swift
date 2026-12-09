@@ -9,7 +9,7 @@ import Foundation
 
 enum CharacterColor { case pink, blue, yellow }
 
-struct CharacterModel: Identifiable, Hashable {
+struct CharacterEntity: Identifiable, Hashable {
     let id = UUID()
     let nameKor: String
     let nameJap: String
