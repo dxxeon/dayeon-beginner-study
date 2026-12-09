@@ -19,8 +19,8 @@ struct CharacterDetailView: View {
                 nameKor: character.nameKor,
                 nameJap: character.nameJap,
                 nameEng: character.nameEng,
-                fgColor: character.theme.fgColor,
-                bgColor: character.theme.bgColor
+                fgColor: character.color.fgColor,
+                bgColor: character.color.bgColor
             )
 
             Image(character.imageName)
@@ -32,12 +32,12 @@ struct CharacterDetailView: View {
                 DetailInfoView(
                     infoLabel: item.label,
                     infoContent: item.content,
-                    fgColor: character.theme.fgColor,
-                    bgColor: character.theme.bgColor
+                    fgColor: character.color.fgColor,
+                    bgColor: character.color.bgColor
                 )
             }
         }
-        .overlay(Rectangle().stroke(character.theme.bgColor, lineWidth: 1))
+        .overlay(Rectangle().stroke(character.color.bgColor, lineWidth: 1))
         .padding(.horizontal, 20)
     }
 }

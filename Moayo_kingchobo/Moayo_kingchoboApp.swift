@@ -1,3 +1,5 @@
+// xcode: set sdk=iOS
+
 //
 //  Moayo_kingchoboApp.swift
 //  Moayo_kingchobo
@@ -11,7 +13,15 @@ import SwiftUI
 struct Moayo_kingchoboApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CharacterListView(
+                viewModel: CharacterListViewModel(
+                    fetchCharactersUseCase: DefaultFetchCharacterUseCase(
+                        repository: DefaultCharacterRepository(
+                            dataSource: CharacterDataSource()
+                        )
+                    )
+                )
+            )
         }
     }
 }

@@ -11,12 +11,12 @@ import Observation
 
 @Observable
 final class CharacterListViewModel {
-    private let fetchCharactersUseCase: FetchCharactersUseCase
+    private let fetchCharactersUseCase: FetchCharacterUseCase
 
     var characters: [CharacterEntity] = []
     var selectedCharacter: CharacterEntity? = nil
 
-    init(fetchCharactersUseCase: FetchCharactersUseCase) {
+    init(fetchCharactersUseCase: FetchCharacterUseCase) {
         self.fetchCharactersUseCase = fetchCharactersUseCase
     }
 

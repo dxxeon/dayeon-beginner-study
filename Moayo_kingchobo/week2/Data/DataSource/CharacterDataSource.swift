@@ -10,7 +10,7 @@ import Foundation
 final class CharacterDataSource {
     func fetchCharacters() -> [CharacterEntity] {
         [
-            CharacterModel(
+            CharacterEntity(
                 nameKor: "치이카와",
                 nameJap: "ちいかわ",
                 nameEng: "CHIIKAWA",
@@ -22,7 +22,7 @@ final class CharacterDataSource {
                 description: "살짝 울보지만 상냥한 성격.\n풀뽑기나 토벌 등을 하며 생활하고 있다."
             ),
             
-            CharacterModel(
+            CharacterEntity(
                 nameKor: "가르마(하치와레)",
                 nameJap: "ハチワレ",
                 nameEng: "HACHIWARE",
@@ -34,7 +34,7 @@ final class CharacterDataSource {
                 description: "치이카와의 친구. 밝고 긍정적이다.\n동굴에서 생활하고 있다."
             ),
             
-            CharacterModel(
+            CharacterEntity(
                 nameKor: "토끼(우사기)",
                 nameJap: "うさぎ",
                 nameEng: "USAGI",

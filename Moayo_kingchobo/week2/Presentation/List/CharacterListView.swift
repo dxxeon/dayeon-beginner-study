@@ -38,9 +38,9 @@ struct CharacterListView: View {
 #Preview {
     CharacterListView(
         viewModel: CharacterListViewModel(
-            fetchCharactersUseCase: DefaultFetchCharactersUseCase(
+            fetchCharactersUseCase: DefaultFetchCharacterUseCase(
                 repository: DefaultCharacterRepository(
-                    dataSource: CharacterLocalDataSource()
+                    dataSource: CharacterDataSource()
                 )
             )
         )
