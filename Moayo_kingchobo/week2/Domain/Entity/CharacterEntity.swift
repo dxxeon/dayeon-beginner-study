@@ -1,22 +1,24 @@
 //
-//  CharacterModel.swift
-//  Moayo_kingchobo
+//  Character.swift
+//  
 //
-//  Created by dayeon on 10/12/26.
+//  Created by dayeon on 12/9/26.
 //
 
-import SwiftUI
+import Foundation
 
-struct CharacterModel: Identifiable, Hashable {
+enum CharacterColor { case pink, blue, yellow }
+
+struct CharacterEntity: Identifiable, Hashable {
     let id = UUID()
     let nameKor: String
     let nameJap: String
     let nameEng: String
-    let bgColor: Color
-    let fgColor: Color
+    let color: CharacterColor
     let listImageName: String
     let imageName: String
     let birthday: String
     let motif: String
     let description: String
 }
+

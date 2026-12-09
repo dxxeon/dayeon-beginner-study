@@ -1,42 +1,43 @@
 //
 //  CharacterDetailView.swift
-//  Moayo_kingchobo
+//  
 //
-//  Created by dayeon on 10/12/26.
+//  Created by dayeon on 12/9/26.
 //
+
 
 import SwiftUI
 
 struct CharacterDetailView: View {
     let viewModel: CharacterDetailViewModel
-    
+
     var body: some View {
         let character = viewModel.character
-        
-        VStack (spacing: 0){
+
+        VStack(spacing: 0) {
             DetailHeaderView(
                 nameKor: character.nameKor,
                 nameJap: character.nameJap,
                 nameEng: character.nameEng,
-                fgColor: character.fgColor,
-                bgColor: character.bgColor)
-            
+                fgColor: character.color.fgColor,
+                bgColor: character.color.bgColor
+            )
+
             Image(character.imageName)
                 .resizable()
                 .scaledToFit()
                 .frame(width: 347)
-            
+
             ForEach(viewModel.infoItems) { item in
                 DetailInfoView(
                     infoLabel: item.label,
                     infoContent: item.content,
-                    fgColor: character.fgColor,
-                    bgColor: character.bgColor)
+                    fgColor: character.color.fgColor,
+                    bgColor: character.color.bgColor
+                )
             }
         }
-        .overlay(Rectangle().stroke(character.bgColor, lineWidth: 1))
+        .overlay(Rectangle().stroke(character.color.bgColor, lineWidth: 1))
         .padding(.horizontal, 20)
     }
 }
-
-
