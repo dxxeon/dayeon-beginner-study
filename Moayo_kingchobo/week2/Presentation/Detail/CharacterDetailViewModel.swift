@@ -1,12 +1,11 @@
 //
 //  CharacterDetailViewModel.swift
-//  Moayo_kingchobo
+//  
 //
-//  Created by dayeon on 10/28/26.
+//  Created by dayeon on 12/9/26.
 //
 
-import SwiftUI
-import Observation
+import Foundation
 
 struct InfoItem: Identifiable {
     let label: String
@@ -14,13 +13,13 @@ struct InfoItem: Identifiable {
     var id: String { label }
 }
 
-class CharacterDetailViewModel {
-    let character: CharacterModel
-    
-    init(character: CharacterModel) {
+final class CharacterDetailViewModel {
+    let character: CharacterEntity
+
+    init(character: CharacterEntity) {
         self.character = character
     }
-    
+
     var infoItems: [InfoItem] {
         [
             InfoItem(label: "생일", content: character.birthday),
